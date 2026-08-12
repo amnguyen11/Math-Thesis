@@ -272,11 +272,11 @@ end
 
 
 % Count of each scenario
-fprintf('\n--- Simulation Summary ---\n');
-fprintf('Total Timesteps:  %d\n', params.timesteps);
-fprintf('Learning Events:  %d (%.2f%%)\n', count_learn, (count_learn/params.timesteps)*100);
-fprintf('Rewire Events:    %d (%.2f%%)\n', count_rewire, (count_rewire/params.timesteps)*100);
-fprintf('Nothing Happened: %d (%.2f%%)\n', count_nothing, (count_nothing/params.timesteps)*100);
+%fprintf('\n--- Simulation Summary ---\n');
+%fprintf('Total Timesteps:  %d\n', params.timesteps);
+%fprintf('Learning Events:  %d (%.2f%%)\n', count_learn, (count_learn/params.timesteps)*100);
+%fprintf('Rewire Events:    %d (%.2f%%)\n', count_rewire, (count_rewire/params.timesteps)*100);
+%fprintf('Nothing Happened: %d (%.2f%%)\n', count_nothing, (count_nothing/params.timesteps)*100);
 
 
 
